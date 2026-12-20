@@ -1,16 +1,19 @@
-## Hi there 👋
+# Good morning, I'm FierceWolf61
 
-<!--
-**FierceWolf61/FierceWolf61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer who enjoys meditation and indie music
 
-Here are some ideas to get you started:
+> Computer engineering student · TypeScript & Node.js · Croatian & Romanian · podcasts 🛠️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a cloud engineer. First, solve the problem. Then write the code. Based in Dallas United States.
+
+**Any fun fact?**
+I still keep a TODO.txt.
+
+**What do you work with?**
+Python & SQL, Swift & iOS, Go, Python, Python & Django.
+
+**Which languages do you speak?**
+Speaks Lithuanian.
+
+_Cheers!_
